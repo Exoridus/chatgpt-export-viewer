@@ -74,7 +74,7 @@
     "jsdom": "^28.1.0",
     "postcss-scss": "^4.0.9",
     "prettier": "^3.6.2",
-    "sass-embedded": "^1.97.3",
+    "sass-embedded": "^1.99.0",
     "stylelint": "^17.3.0",
     "stylelint-config-recess-order": "^7.6.1",
     "stylelint-config-standard": "^40.0.0",
